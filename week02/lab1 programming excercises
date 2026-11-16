@@ -1,0 +1,71 @@
+'''
+x= input("Enter your first name: ")
+x2= input("Enter your last name: ")
+print("Hello", x, x2)
+
+f_name = input("Enter your first name: ")
+l_name = input("Enter your last name: ")
+print("Hello", l_name, ",", f_name)  
+
+
+
+x= 22
+y= "bri"
+z= 3.5
+
+print(type(x))
+print(type(y))
+print(type(z))
+
+print(" a\nb\nc\nd\ne\nf ")
+
+x= "C:\\users\\rick\\documents"
+print(x)
+print("--SYSTEM MENU-- \n1.open file\n2.save file")
+z= ' the professor said,  \"make sure you escape matching quotes!\"'
+print(z)
+
+
+L = input("Enter the length of the rectangle: ")
+W = input("Enter the width of the rectangle: ")
+print("The area of the rectangle is:", int(L) * int(W)) '''
+
+
+''' x= input("Enter your first name: ")
+y= input("Enter your total monthly budget: ")
+z= input("Enter your total daily food costs: ")
+print("Your remaining budget is:", int(y) - (float(z) * 30))
+
+print("--- BUDGET SUMMARY")
+print( " name:", x, " | food: ", y, " | remaining budget: ", int(y) - (float(z) * 30))
+
+# q 9 
+
+pi= 3.14
+r= float(input("Enter the radius of the circle: "))
+area = pi * r**2
+print("The area of the circle is:", area)
+
+
+c= float(input("Enter the temperature in Celsius: "))
+
+f = c * (9/5) + 32
+print("The temperature in Fahrenheit is:", f)
+
+x= input("enter the first number: ")
+y= input("Enter the second number: ")
+z= input("Enter the third number: ")
+
+print(" the average of x, y, and z is:", (float(x) + float(y) + float(z)) / 3)
+
+
+x= input("Enter a value for x: ")
+y= input("Enter a value for y: ")
+print("x is now:", y)
+print("y is now:", x) '''
+
+og= float(input(" enter original price:"))
+disc= float(input(" enter discount percentage:"))
+t= float(input(" enter the tax percentage:"))
+final_price = og * (1 - disc / 100) * (1 + t / 100)
+print("The final price is:", final_price)
